@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+        <title>viewport없음</title>
+        <style>
+            body {
+                background-color: aqua;
+            }
+
+            /* 화면에 너비가 0px ~ 1280px 데스크탑 */
+            @media (max-width: 1280px) {
+                body {
+                    background-color: blue;
+                }
+                h1::after {
+                    content: "화면의 너비가 0px ~ 1280px 데스크탑";
+                }
+            }
+            /* 화면에 너비가 0px ~ 1024px 데스크탑 */
+            @media (max-width: 10240px) {
+                body {
+                    background-color: rgb(204, 0, 255);
+                }
+                h1::after {
+                    content: "화면의 너비가 0px ~ 1024px 데스크탑";
+                }
+            }
+            /* 화면에 너비가 0px ~ 960px 노트북 */
+            @media (max-width: 960px) {
+                body {
+                    background-color: rgb(0, 225, 255);
+                }
+                h1::after {
+                    content: "화면의 너비가 0px ~ 960px 노트북";
+                }
+            }
+            /* 화면에 너비가 0px ~ 768px 테블릿 */
+            @media (max-width: 768px) {
+                body {
+                    background-color: rgb(102, 255, 0);
+                }
+                h1::after {
+                    content: "화면의 너비가 0px ~ 768px 데스크탑";
+                }
+            }
+            /* 화면에 너비가 0px ~ 480px 모바일 */
+            @media (max-width: 480px) {
+                body {
+                    background-color: rgb(255, 238, 0);
+                }
+                h1::after {
+                    content: "화면의 너비가 0px ~ 480px 데스크탑";
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>화면너비</h1>
+        <p>
+            헌법에 의하여 체결·공포된 조약과 일반적으로 승인된 국제법규는 국내법과 같은 효력을 가진다. 국가는
+            사회보장·사회복지의 증진에 노력할 의무를 진다. 선거에 관한 경비는 법률이 정하는 경우를 제외하고는 정당 또는
+            후보자에게 부담시킬 수 없다. 국가는 건전한 소비행위를 계도하고 생산품의 품질향상을 촉구하기 위한
+            소비자보호운동을 법률이 정하는 바에 의하여 보장한다. 헌법재판소에서 법률의 위헌결정, 탄핵의 결정, 정당해산의
+            결정 또는 헌법소원에 관한 인용결정을 할 때에는 재판관 6인 이상의 찬성이 있어야 한다. 법률은 특별한 규정이
+            없는 한 공포한 날로부터 20일을 경과함으로써 효력을 발생한다. 체포·구속·압수 또는 수색을 할 때에는 적법한
+            절차에 따라 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다. 다만, 현행범인인 경우와 장기 3년
+            이상의 형에 해당하는 죄를 범하고 도피 또는 증거인멸의 염려가 있을 때에는 사후에 영장을 청구할 수 있다. 한
+            회계연도를 넘어 계속하여 지출할 필요가 있을 때에는 정부는 연한을 정하여 계속비로서 국회의 의결을 얻어야
+            한다. 국무회의는 대통령·국무총리와 15인 이상 30인 이하의 국무위원으로 구성한다. 훈장등의 영전은 이를 받은
+            자에게만 효력이 있고, 어떠한 특권도 이에 따르지 아니한다. 일반사면을 명하려면 국회의 동의를 얻어야 한다.
+            국무위원은 국무총리의 제청으로 대통령이 임명한다.
+        </p>
+    </body>
+</html>
